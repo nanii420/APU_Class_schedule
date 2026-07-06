@@ -1,0 +1,116 @@
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    color: #00ff66;
+}
+
+/* FORM */
+.form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* CARD GRID */
+.day {
+    flex: 1;
+    min-width: 160px;   /* key: keeps them small */
+    max-width: 180px;
+}
+
+.day h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* CARD STYLE */
+.card {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* UPCOMING */
+.upcoming {
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 20px #00ff66;
+}
+
+/* FINISHED */
+.finished {
+    background: rgba(120, 120, 120, 0.1);
+    border: 1px solid gray;
+    color: gray;
+}
+
+/* CANCELLED (GRAY + RED GLOW) */
+.cancelled {
+    background: rgba(120, 0, 0, 0.15);
+    border: 1px solid red;
+    color: #aaa;
+    box-shadow: 0 0 15px red;
+    text-decoration: line-through;
+}
+
+/* BUTTONS */
+button {
+    background: #00ff66;
+    border: none;
+    padding: 5px 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#schedule {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap; /* IMPORTANT: allows wrapping instead of overflow */
+}
+
+#weekTitle {
+    text-align: center;
+    color: #00ff66;
+    margin: 10px 0 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+.week-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0 15px 0;
+}
+
+#weekNumber {
+    color: #00ff66;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.week-controls button {
+    padding: 6px 12px;
+    font-size: 12px;
+}

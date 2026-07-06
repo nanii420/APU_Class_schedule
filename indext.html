@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>University Routine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>University Routine</h1>
+<h2 id="weekTitle"></h2>
+<div class="week-controls">
+    <button onclick="changeWeek(-1)">◀</button>
+    <span id="weekNumber"></span>
+    <button onclick="changeWeek(1)">▶</button>
+</div>
+
+<div class="form">
+
+    <select id="day">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+    </select>
+
+    <input id="course" placeholder="Course">
+    <input id="time" placeholder="10:15 - 12:15">
+    <input id="room" placeholder="Room">
+    <input id="faculty" placeholder="Faculty">
+
+    <button onclick="addClass()">Add</button>
+
+</div>
+
+<div id="schedule"></div>
+
+<script src="main.js"></script>
+
+</body>
+
+</html>
